@@ -1,2 +1,4 @@
-# 카테고리1
-* TEST(https://github.com/yooeee/spring_study_0/wiki)
+# HOME
+# 서버 관리
+# 개발
+# 코드분석,테스트
