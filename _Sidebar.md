@@ -1,4 +1,4 @@
-# HOME(https://github.com/Hyunji523/FIMS/wiki)
+# [HOME](https://github.com/Hyunji523/FIMS/wiki)
 
 # 서버 관리
 * [개발서버 시스템 원격 접속](https://github.com/Hyunji523/FIMS/wiki)
