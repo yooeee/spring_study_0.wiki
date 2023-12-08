@@ -1,7 +1,7 @@
 # HOME(https://github.com/Hyunji523/FIMS/wiki)
 
 # 서버 관리
-* 개발서버 시스템 원격 접속
+* [개발서버 시스템 원격 접속](https://github.com/Hyunji523/FIMS/wiki)
 * 건기연 개발서버 원격접속 계정신청 url
 * 데이터베이스 백업 및 복원
 * Swagger
